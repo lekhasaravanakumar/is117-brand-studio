@@ -281,7 +281,7 @@ I will ask a classmate to try the four user stories without coaching. I will rec
 
 ### Peer feedback
 
-Peer testing has not happened yet. I still need to ask a classmate to review the storefront and try the planned shopping tasks. After receiving feedback, I will record what they said, decide whether a change is needed, and update the project documentation honestly.
+Peer testing is still pending. I plan to ask a classmate to test the storefront and share feedback. I will record their feedback and make any needed changes.
 
 ### AI assistance
 
