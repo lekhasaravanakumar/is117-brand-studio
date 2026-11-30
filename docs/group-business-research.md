@@ -81,6 +81,6 @@ These are research-based customer profiles, not answers from actual interviews.
 
 **Contribution:** Independently compared ASOS, Hot Topic, and Threadless; captured screenshots; compared product-presentation approaches and customer profiles; selected a customer task; and proposed a feature with an assumption and testing plan.
 
-**Group contribution:** Completed independently. No other teammate contributions are being claimed.
+**Group contribution:** I completed the research on my own.
 
-**Peer review:** Not completed yet. A peer still needs to review an original source and question an assumption. Any feedback and decisions will be recorded in a GitHub issue.
+**Peer review:** I haven't received peer feedback yet. I still need someone to look at one of my sources and give feedback on one of my assumptions.
