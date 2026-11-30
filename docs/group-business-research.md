@@ -9,6 +9,7 @@
 ## 1. Compare three relevant websites
 
 ### ASOS — Graphic Tees
+
 [ASOS](https://www.asos.com/us/women/tops/printed-graphic-t-shirts/cat/?cid=19825)
 
 ASOS uses model photos to show how shirts look when worn. It organizes products into categories and provides sorting and filtering options. Its graphic designs include flowers, butterflies, slogans, and logos.
@@ -16,6 +17,7 @@ ASOS uses model photos to show how shirts look when worn. It organizes products 
 Screenshot: `research/asos.png`
 
 ### Hot Topic — Graphic Tees
+
 [Hot Topic](https://www.hottopic.com/tees/)
 
 Hot Topic organizes shirts around interests such as anime, music, pop culture, horror, and gaming. It displays product images, names, and prices to help customers find designs connected to their interests.
@@ -23,6 +25,7 @@ Hot Topic organizes shirts around interests such as anime, music, pop culture, h
 Screenshot: `research/hot-topic.png`
 
 ### Threadless — Artist Marketplace
+
 [Threadless](https://www.threadless.com/shop/)
 
 Threadless sells products featuring artwork by independent artists. It highlights popular, trending, and new designs, making discovering creative artwork an important part of its shopping experience.
