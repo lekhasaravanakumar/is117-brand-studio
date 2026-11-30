@@ -200,3 +200,89 @@ The next check is to ask a classmate to use the storefront without coaching. I s
 The research supports continuing with the expressive-style audience as Wildflower Studio's primary direction. Threadless, Hot Topic, and ASOS each show different ways that graphic T-shirts can connect with interests, artwork, and personal style. Wildflower Studio will use these ideas to support its own Creator identity without copying another brand.
 
 The audience hypotheses and proposed features still need to be checked through actual peer feedback.
+
+# Review 2 — Plan — T-shirt
+
+## 1. Shopper, brand promise, and store design
+
+### Primary shopper
+
+The primary shopper is someone who wants clothing to express their personality and help them stand out. They are interested in creative and unconventional styles instead of following the same trends as everyone else. This is an audience hypothesis based on my research, and it still needs to be tested with actual feedback.
+
+### Brand promise
+
+Wildflower Studio's promise is "Bloom in your own way." The brand encourages shoppers to express themselves through creativity and personal style. Its Creator personality is creative, quirky, and bold.
+
+### Two visual directions
+
+**Option A — Modernist:** This design would use a structured grid, simple typography, clean spacing, and a more organized layout. It would make the store feel clear and easy to navigate, but it might not communicate enough of the brand's playful personality.
+
+**Option B — Postmodernist:** This design would use bold colors, expressive typography, geometric shapes, and playful combinations. It would give the store a more unconventional personality and make the brand feel creative.
+
+I chose Option B because it fits Wildflower Studio's Creator identity and supports the promise of personal expression. The colors include vivid pink, deep purple, tangerine, teal, and warm ivory.
+
+### Two honest persuasion methods
+
+1. **Self-expression:** The message "Your style, your rules" connects the T-shirt to the shopper's interest in expressing their personality. It encourages personal style without promising that the shirt will change someone's life or make them more popular.
+
+2. **Transparency:** The store will clearly explain that it presents a plain white T-shirt and a classroom shopping demonstration. It will state that no real purchase, payment, or personal information is collected.
+
+### Tools
+
+I will continue using HTML for page structure, CSS for the visual design, and JavaScript for the shopping interactions. GitHub Pages will host the website. I chose these tools because the existing storefront already uses them, so adding another framework is not necessary for this project.
+
+## 2. User stories and acceptance checks
+
+1. **Explore the shirt:** As a shopper, I want to understand what the T-shirt and brand represent so I can decide whether they match my style.
+
+   **Check:** A classmate can identify the product and explain the brand's main message.
+
+2. **Choose a size:** As a shopper, I want to select a size and add the shirt to the demo bag so I can try the shopping interaction.
+
+   **Check:** Selecting a size and adding the shirt updates the demo bag correctly.
+
+3. **Review my demo order:** As a shopper, I want to review the item and total so I can check the information before completing the demonstration.
+
+   **Check:** The item, quantity, and displayed total match the selections.
+
+4. **Return to my demo order:** As a shopper, I want to see the same order reference and total after reloading the page so I can confirm that my demo order information was saved.
+
+   **Check:** The same order reference and total appear after reloading the page in the same browser.
+
+### Planned demo checkout
+
+The checkout will use fictional information and will not process a real payment. JavaScript will create a unique order reference and calculate the demo total. It will save the reference and total in the browser's localStorage. When the confirmation page loads again, JavaScript will retrieve those saved values and display the same reference and total.
+
+This storage is limited to the same browser on the same device. It is not a real order database, and the information will not be shared across devices. No payment details, passwords, or personal information will be collected.
+
+The existing storefront currently has a size selector and temporary demo bag. The checkout and saved order confirmation described here are planned features, not features I am claiming are already implemented.
+
+## 3. Connection to the React documentary
+
+One idea I learned from the React documentary is that complicated interfaces can be easier to manage when they are separated into smaller reusable components. In Wildflower Studio, the product information, size selector, and demo bag could each be treated as separate components. The selected size is also an example of state because it changes when a shopper makes a selection. My current website uses HTML, CSS, and JavaScript instead of React, but the documentary helped me understand why organizing an interface into smaller parts can make it easier to maintain.
+
+## 4. Accessibility, privacy, and testing
+
+### Keyboard testing
+
+I will use Tab and Shift + Tab to move through the page and Enter to activate buttons and links. I will check that the focus is visible and that the shopping interaction can be used without a mouse.
+
+### Phone testing
+
+I will test the store at a narrow screen size. Text, product information, and buttons should remain readable and usable without horizontal scrolling.
+
+### Privacy
+
+The checkout demonstration will use fictional data only. It will not collect payment details, passwords, or personal information. The store will clearly explain that it is a classroom demonstration.
+
+### Measurement
+
+I will ask a classmate to try the four user stories without coaching. I will record whether they can identify the product, select a size, review the demo order, and find the same order reference and total after reloading. I will use a checklist to record which tasks they complete without help.
+
+### Peer feedback
+
+Peer testing has not happened yet. I still need to ask a classmate to review the storefront and try the planned shopping tasks. After receiving feedback, I will record what they said, decide whether a change is needed, and update the project documentation honestly.
+
+### AI assistance
+
+I used AI to help organize the plan, compare possible design directions, and turn the research into user stories and acceptance checks. I reviewed the suggestions against my existing brand decisions and project research. I made the final choices about the shopper, visual direction, persuasion methods, and tools.
