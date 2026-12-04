@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Compare two Wildflower Studio T-shirt storefront layouts."
+    />
+    <title>Compare the storefronts — Wildflower Studio</title>
+    <link rel="stylesheet" href="styles.css" />
+    <style>
+      .comparison {
+        max-width: 900px;
+        margin: 4rem auto;
+        padding: 1.5rem;
+      }
+      .comparison-options {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.5rem;
+        margin-top: 2rem;
+      }
+      .comparison-options a {
+        display: block;
+        padding: 2rem;
+        border: 1px solid #bdaac7;
+        border-radius: 1rem;
+        text-decoration: none;
+      }
+      .comparison-options a:hover {
+        transform: translateY(-3px);
+      }
+      @media (max-width: 600px) {
+        .comparison-options {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <main id="main" class="comparison">
+      <p class="eyebrow">Wildflower Studio / IS117</p>
+      <h1>Two ways to shop.</h1>
+      <p>
+        Both versions feature the same white T-shirt, $28 demo price, sizes,
+        quantity selection, order review, and fictional checkout. The difference
+        is the page layout.
+      </p>
+      <div class="comparison-options">
+        <a href="index.html"
+          ><h2>Build A</h2>
+          <p>
+            Product-first layout. The product image and shopping details share
+            the main section.
+          </p>
+          <strong>View Build A ↗</strong></a
+        >
+        <a href="build-b.html"
+          ><h2>Build B</h2>
+          <p>
+            Editorial layout. The message and product details lead, with the
+            product image alongside.
+          </p>
+          <strong>View Build B ↗</strong></a
+        >
+      </div>
+      <p><a href="styleguide.html">View the style guide</a></p>
+      <p class="field-help">
+        Classroom demo only. No real payment or personal information is
+        collected.
+      </p>
+    </main>
+  </body>
+</html>

@@ -249,13 +249,13 @@ I will continue using HTML for page structure, CSS for the visual design, and Ja
 
    **Check:** The same order reference and total appear after reloading the page in the same browser.
 
-### Planned demo checkout
+### Implemented demo checkout
 
-The checkout will use fictional information and will not process a real payment. JavaScript will create a unique order reference and calculate the demo total. It will save the reference and total in the browser's localStorage. When the confirmation page loads again, JavaScript will retrieve those saved values and display the same reference and total.
+The storefront now includes quantity selection, a demo bag, an order summary, and a demo checkout. JavaScript calculates the total using the fictional $28 shirt price and creates an order reference when the shopper places a demo order.
 
-This storage is limited to the same browser on the same device. It is not a real order database, and the information will not be shared across devices. No payment details, passwords, or personal information will be collected.
+The order reference, items, quantity, total, and date are saved in the browser's localStorage. The order history can display the saved order after the page is reloaded in the same browser. This is not a real order database. No payment details, passwords, or personal information are collected.
 
-The existing storefront currently has a size selector and temporary demo bag. The checkout and saved order confirmation described here are planned features, not features I am claiming are already implemented.
+Build A keeps the original product-first layout. Build B provides an editorial layout for comparison. Both layouts use the same product and shopping interactions. The comparison page links to both versions.
 
 ## 3. Connection to the React documentary
 
@@ -286,3 +286,20 @@ Peer testing is still pending. I plan to ask a classmate to test the storefront 
 ### AI assistance
 
 I used AI to help organize the plan, compare possible design directions, and turn the research into user stories and acceptance checks. I reviewed the suggestions against my existing brand decisions and project research. I made the final choices about the shopper, visual direction, persuasion methods, and tools.
+
+
+## 5. Build A/B implementation and checks
+
+BUILD-AB-001 adds the two storefront layouts, a comparison page, quantity selection, order summaries, fictional demo checkout, and browser-based order history.
+
+The automated `npm run check` completed successfully on December 3, 2026:
+- Prettier formatting check passed.
+- ESLint, HTML validation, and Stylelint passed.
+- All 7 server tests passed.
+- All 16 Playwright browser tests passed.
+- Automated accessibility and narrow-screen checks covered the storefronts and comparison page.
+- Checkout and saved order history were tested on both Build A and Build B.
+
+My current design preference is Build A. I prefer the “Bloom in your own way.” message and having the product and shopping information on the right rather than the left.
+
+Classmate testing and feedback are still pending. Automated tests do not replace feedback from an actual shopper.
