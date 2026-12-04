@@ -10,6 +10,7 @@
     <title>Wildflower Studio — Bloom in your own way.</title>
     <link rel="icon" href="data:," />
     <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="checkout.css" />
     <script src="shop.js" defer></script>
   </head>
   <body>
@@ -38,6 +39,8 @@
       <nav class="main-nav" aria-label="Main navigation">
         <a class="nav-link" href="index.html" aria-current="page">Shop</a>
         <a class="nav-link" href="styleguide.html">Style guide</a>
+        <a class="nav-link" href="build-b.html">Build B</a>
+        <a class="nav-link" href="ab.html">Compare A/B</a>
         <a class="nav-link" href="studio.html"
           >Studio <span aria-hidden="true">↗</span></a
         >
@@ -115,13 +118,22 @@
                 Choose a size before adding the shirt to your demo bag.
               </p>
             </fieldset>
+            <label class="quantity-label" for="quantity">Quantity</label>
+            <input
+              id="quantity"
+              name="quantity"
+              type="number"
+              min="1"
+              max="10"
+              value="1"
+            />
             <button class="button button-primary add-button" type="submit">
               Add to demo bag <span aria-hidden="true">↗</span>
             </button>
           </form>
           <p class="demo-disclaimer">
-            A classroom interaction, using fictional product data. No order,
-            payment, or personal information is collected.
+            A classroom demo using fictional product data. No real payment or
+            personal information is collected.
           </p>
           <dl class="product-facts">
             <div>
@@ -164,11 +176,43 @@
             Empty demo bag
           </button>
           <p class="field-help">
-            The bag resets when this page reloads. There is no checkout.
+            Your demo bag resets when you reload. Completed demo orders are
+            saved in this browser only.
           </p>
         </div>
       </section>
 
+      <section class="checkout-section wrap" aria-labelledby="checkout-title">
+        <div>
+          <p class="eyebrow">Review before placing your demo order</p>
+          <h2 id="checkout-title">Order summary.</h2>
+          <p class="field-help">
+            Fictional checkout only. No payment or personal details are
+            requested.
+          </p>
+        </div>
+        <div class="checkout-details">
+          <p id="checkout-items">Your bag is empty.</p>
+          <p class="checkout-total">
+            Demo total: <strong id="checkout-total">$0.00</strong>
+          </p>
+          <button
+            id="place-order"
+            class="button button-primary"
+            type="button"
+            disabled
+          >
+            Place demo order
+          </button>
+          <p id="order-status" role="status" aria-live="polite"></p>
+        </div>
+      </section>
+      <section class="order-history wrap" aria-labelledby="history-title">
+        <p class="eyebrow">Saved in this browser</p>
+        <h2 id="history-title">Demo order history.</h2>
+        <ul id="order-history-list"></ul>
+        <p id="history-empty" class="field-help">No demo orders yet.</p>
+      </section>
       <section class="starter-next wrap" aria-labelledby="next-title">
         <p class="eyebrow">A little more you</p>
         <h2 id="next-title">Your style, your rules.</h2>

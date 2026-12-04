@@ -50,6 +50,8 @@ test("keyboard: the skip link reaches main and the size controls work without a 
   await page.keyboard.press("ArrowRight");
   await expect(page.locator('input[name="size"][value="M"]')).toBeChecked();
   await page.keyboard.press("Tab");
+  await expect(page.locator("#quantity")).toBeFocused();
+  await page.keyboard.press("Tab");
   await expect(
     page.getByRole("button", { name: "Add to demo bag", exact: true }),
   ).toBeFocused();
@@ -57,7 +59,13 @@ test("keyboard: the skip link reaches main and the size controls work without a 
   await expect(page.locator("#bag-count")).toHaveText("1");
 });
 
-for (const route of ["/", "/styleguide.html", "/studio.html"]) {
+for (const route of [
+  "/",
+  "/build-b.html",
+  "/ab.html",
+  "/styleguide.html",
+  "/studio.html",
+]) {
   test(`page integrity and automated accessibility: ${route}`, async ({
     page,
   }) => {
@@ -115,5 +123,33 @@ for (const route of ["/", "/styleguide.html", "/studio.html"]) {
       ),
     ).toBeTruthy();
     await expect(page.getByRole("main")).toBeVisible();
+  });
+}
+
+for (const route of ["/", "/build-b.html"]) {
+  test(`demo checkout and saved order history work on ${route}`, async ({
+    page,
+  }) => {
+    await page.goto(route);
+    await page.locator('input[name="size"][value="M"]').check();
+    await page.locator("#quantity").fill("2");
+    await page
+      .getByRole("button", { name: "Add to demo bag", exact: true })
+      .click();
+
+    await expect(page.locator("#bag-count")).toHaveText("2");
+    await expect(page.locator("#checkout-total")).toHaveText("$56.00");
+
+    await page.getByRole("button", { name: "Place demo order" }).click();
+
+    const status = page.locator("#order-status");
+    await expect(status).toContainText("Demo order placed");
+    const confirmation = await status.textContent();
+    const reference = confirmation.match(/WF-[A-Z0-9]+/)[0];
+
+    await expect(page.locator("#bag-count")).toHaveText("0");
+    await page.reload();
+    await expect(page.locator("#order-history-list")).toContainText(reference);
+    await expect(page.locator("#order-history-list")).toContainText("$56.00");
   });
 }
