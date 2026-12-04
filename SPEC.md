@@ -287,12 +287,12 @@ Peer testing is still pending. I plan to ask a classmate to test the storefront 
 
 I used AI to help organize the plan, compare possible design directions, and turn the research into user stories and acceptance checks. I reviewed the suggestions against my existing brand decisions and project research. I made the final choices about the shopper, visual direction, persuasion methods, and tools.
 
-
 ## 5. Build A/B implementation and checks
 
 BUILD-AB-001 adds the two storefront layouts, a comparison page, quantity selection, order summaries, fictional demo checkout, and browser-based order history.
 
 The automated `npm run check` completed successfully on December 3, 2026:
+
 - Prettier formatting check passed.
 - ESLint, HTML validation, and Stylelint passed.
 - All 7 server tests passed.

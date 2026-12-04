@@ -9,12 +9,12 @@ AI-drafted task evidence, not a transcript or grade. Review this record for accu
 
 ## Student contributions
 
-| Checkpoint | Actual student words or labeled paraphrase | Assistance supplied | Evidence or gap |
-| --- | --- | --- | --- |
-| Choice and reason | The learner preferred Build A, explaining that they liked the “Bloom in your own way.” message and wanted the product and shopping information on the right rather than the left. | AI helped implement both layouts and asked the learner to compare them. | Actual stated preference and reason. |
-| Prediction or visitor benefit | Pending. | AI proposed the two layouts and shopping interactions. | No separate learner prediction has been recorded. |
-| Interpretation of one actual test | Pending. | AI explained the automated test results. | The test output is recorded below, but the learner's own interpretation has not yet been recorded. |
-| Browser observation and keep/revise decision | The learner selected Build A as the preferred layout because of its brand message and right-side product information. | AI helped build the comparison page and both layouts. | Build A is the current preferred direction. Classmate feedback is still pending. |
+| Checkpoint                                   | Actual student words or labeled paraphrase                                                                                                                                        | Assistance supplied                                                     | Evidence or gap                                                                                    |
+| -------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
+| Choice and reason                            | The learner preferred Build A, explaining that they liked the “Bloom in your own way.” message and wanted the product and shopping information on the right rather than the left. | AI helped implement both layouts and asked the learner to compare them. | Actual stated preference and reason.                                                               |
+| Prediction or visitor benefit                | Pending.                                                                                                                                                                          | AI proposed the two layouts and shopping interactions.                  | No separate learner prediction has been recorded.                                                  |
+| Interpretation of one actual test            | Pending.                                                                                                                                                                          | AI explained the automated test results.                                | The test output is recorded below, but the learner's own interpretation has not yet been recorded. |
+| Browser observation and keep/revise decision | The learner selected Build A as the preferred layout because of its brand message and right-side product information.                                                             | AI helped build the comparison page and both layouts.                   | Build A is the current preferred direction. Classmate feedback is still pending.                   |
 
 ## AI work and evidence links
 
