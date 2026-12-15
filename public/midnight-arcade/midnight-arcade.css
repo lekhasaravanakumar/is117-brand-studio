@@ -741,6 +741,7 @@ body.editorial .order-history-heading {
 
 body.editorial .order-history-heading h2 {
   margin-top: 0.6rem;
+  text-align: left;
 }
 
 body.editorial #order-history-list,
