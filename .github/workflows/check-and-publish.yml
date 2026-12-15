@@ -12,16 +12,34 @@ permissions:
 jobs:
   check:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
       - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.event.pull_request.head.ref || github.ref }}
       - uses: actions/setup-node@v7
         with:
           node-version: 22
           cache: npm
       - run: npm ci
       - run: npx playwright install --with-deps chromium
-      - name: Apply Prettier formatting before checks
+      - name: Apply Prettier formatting
         run: npx prettier --write public/ab.html public/build-b.html public/index.html public/midnight-arcade.css public/studio.html public/styleguide.html SPEC.md
+      - name: Automatically fix CSS lint issues
+        run: npx stylelint 'public/**/*.css' --fix
+      - name: Save automatic formatting fixes to the pull request branch
+        if: github.event_name == 'pull_request'
+        env:
+          PR_BRANCH: ${{ github.event.pull_request.head.ref }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/ab.html public/build-b.html public/index.html public/midnight-arcade.css public/studio.html public/styleguide.html SPEC.md
+          if ! git diff --cached --quiet; then
+            git commit -m "Apply automatic formatting and CSS lint fixes"
+            git push origin "HEAD:${PR_BRANCH}"
+          fi
       - run: npm run check
 
   pages-status:
@@ -91,7 +109,7 @@ jobs:
       - name: Check out Midnight Arcade
         uses: actions/checkout@v7
         with:
-          ref: ${{ github.event.pull_request.head.sha }}
+          ref: ${{ github.event.pull_request.head.ref }}
           path: preview-source
       - name: Add the branch as a separate preview folder
         run: |
