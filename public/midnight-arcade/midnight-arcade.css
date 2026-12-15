@@ -777,3 +777,57 @@ body.editorial #history-empty {
     text-align: left;
   }
 }
+
+
+/* Build A order history matches the Build B game log layout. */
+body:not(.editorial) .order-history {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 3rem;
+  align-items: start;
+}
+
+body:not(.editorial) .order-history-heading {
+  grid-column: 1;
+  grid-row: 1;
+  text-align: center;
+}
+
+body:not(.editorial) .order-history-heading h2 {
+  margin-top: 0.6rem;
+  text-align: left;
+}
+
+body:not(.editorial) #order-history-list,
+body:not(.editorial) #history-empty {
+  grid-column: 2;
+  text-align: left;
+}
+
+body:not(.editorial) #order-history-list {
+  grid-row: 1;
+  justify-self: stretch;
+}
+
+body:not(.editorial) #history-empty {
+  grid-row: 1;
+}
+
+@media (width <= 700px) {
+  body:not(.editorial) .order-history {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  body:not(.editorial) .order-history-heading,
+  body:not(.editorial) #order-history-list,
+  body:not(.editorial) #history-empty {
+    grid-column: 1;
+    grid-row: auto;
+  }
+
+  body:not(.editorial) #order-history-list,
+  body:not(.editorial) #history-empty {
+    text-align: left;
+  }
+}
