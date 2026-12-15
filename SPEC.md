@@ -303,3 +303,16 @@ The automated `npm run check` completed successfully on December 3, 2026:
 My current design preference is Build A. I prefer the “Bloom in your own way.” message and having the product and shopping information on the right rather than the left.
 
 Classmate testing and feedback are still pending. Automated tests do not replace feedback from an actual shopper.
+
+## Midnight Arcade rebrand — December 15, 2026
+
+The current storefront direction is **Midnight Arcade / @TEE**. This is a new visual direction applied to the existing Build A/B classroom storefront; the earlier Wildflower Studio research and decisions above remain a record of the previous version.
+
+- **Current identity:** Midnight Arcade, with the @TEE mark.
+- **Brand feel:** playful, energetic, confident, and arcade-inspired.
+- **Visual system:** deep-purple background, subtle pixel grid, scanline overlay, pixel-style logo and labels, rounded bold Space Grotesk headlines, neon-pink accents, neon-green primary actions, and lavender product panels.
+- **Product remains unchanged:** one fictional plain white T-shirt at $28 USD, sizes S/M/L/XL.
+- **Interactions remain unchanged:** size selection, quantity, demo bag, order summary, fictional demo order reference, and browser-only demo order history. No real payment or personal information is collected.
+- **Build A and Build B remain separate layout options** and continue to use the same product and shopping behavior.
+- **Peer testing remains pending.** No classmate feedback is claimed by this rebrand.
+- The shared Midnight Arcade stylesheet is `public/midnight-arcade.css`; the shared logo is `public/assets/wordmark.svg`.
