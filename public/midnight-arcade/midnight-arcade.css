@@ -672,3 +672,49 @@ textarea:focus-visible {
     font-size: 0.62rem;
   }
 }
+
+
+/* Build B keeps its editorial, text-first composition. */
+body.editorial .product-section {
+  grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+  align-items: center;
+}
+
+body.editorial .product-information {
+  grid-column: 1;
+  grid-row: 1;
+  max-width: 640px;
+  padding-block: 2.5rem;
+}
+
+body.editorial .product-visual {
+  grid-column: 2;
+  grid-row: 1;
+  transform: rotate(1deg);
+}
+
+body.editorial .editorial-kicker {
+  color: #ff8be6;
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  line-height: 1.8;
+  letter-spacing: 0.04em;
+}
+
+@media (width <= 700px) {
+  body.editorial .product-section {
+    grid-template-columns: 1fr;
+  }
+
+  body.editorial .product-information {
+    grid-column: 1;
+    grid-row: 1;
+    padding-block: 1rem;
+  }
+
+  body.editorial .product-visual {
+    grid-column: 1;
+    grid-row: 2;
+    transform: none;
+  }
+}
