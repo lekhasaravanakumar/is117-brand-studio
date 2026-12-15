@@ -1,6 +1,7 @@
 # Review 1 - Research - Midnight Arcade T-shirt
 
-**Research checked:** December 15, 2026  
+**Research checked:** December 15, 2026
+
 **Brand direction:** Retro gaming-inspired streetwear
 
 For this research, I looked at three websites that connect to gaming, retro style, and streetwear. I wanted to see what I liked about them and what ideas I could use for Midnight Arcade.
@@ -8,19 +9,22 @@ For this research, I looked at three websites that connect to gaming, retro styl
 ## 1. Clothing-site comparison
 
 ### 9bitshirts
-Original site: https://9bitshirts.com/  
+Original site: https://9bitshirts.com/
+
 Date checked: December 15, 2026
 
 **What I noticed:** I like that they have a lot of different collections to choose from, and the designs are actually really good. The website also has a simple layout, so it is easy to get around. There aren't too many sections everywhere, which makes it easier to find things.
 
 ### Space Ace
-Original site: https://spaceace.ink/shop/retro-gaming-shirts  
+Original site: https://spaceace.ink/shop/retro-gaming-shirts
+
 Date checked: December 15, 2026
 
 **What I noticed:** Space Ace is my favorite out of the three. I like that everything is animated and there are GIFs. It makes the website feel like a fun game and makes me want to keep looking around. It also gives me that nostalgic, retro feeling that I want Midnight Arcade to have.
 
 ### Culture Kings
-Original site: https://www.culturekings.com/collections/gaming-merch  
+Original site: https://www.culturekings.com/collections/gaming-merch
+
 Date checked: December 15, 2026
 
 **What I noticed:** Culture Kings looks like an actual clothing brand website, so the layout feels familiar and easy to understand. I also like the designs because they are bold, edgy, and unique. I think it attracts gamers as well as people who like baggy streetwear and want to wear something different.
