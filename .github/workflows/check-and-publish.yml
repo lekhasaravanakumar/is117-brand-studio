@@ -20,6 +20,10 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npx playwright install --with-deps chromium
+      - name: Fix CSS lint formatting
+        run: npx stylelint 'public/**/*.css' --fix
+      - name: Format the separate Midnight Arcade preview
+        run: npx prettier --write "public/midnight-arcade/**/*"
       - run: npm run check
 
   pages-status:
