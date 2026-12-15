@@ -147,7 +147,10 @@ h1 {
 }
 
 .wordmark {
-  filter: drop-shadow(0 0 8px rgb(255 79 216 / 35%));
+  width: 300px;
+  max-width: 100%;
+  height: auto;
+  filter: drop-shadow(0 0 10px rgb(255 79 216 / 45%));
 }
 
 .main-nav {
@@ -319,6 +322,44 @@ textarea:focus-visible {
 .button-secondary:hover {
   color: #fff;
   background: #4b2c78;
+}
+
+#place-order {
+  width: min(100%, 25rem);
+  min-height: 4.1rem;
+  margin-top: 1rem;
+  padding-inline: 1.5rem;
+  border: 2px solid #b7ff4a;
+  border-radius: 0.8rem;
+  color: #160b2b;
+  background: #ff4fd8;
+  box-shadow:
+    0 0 0 3px rgb(255 79 216 / 18%),
+    6px 6px 0 #b7ff4a,
+    0 0 22px rgb(255 79 216 / 32%);
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.035em;
+  text-transform: uppercase;
+}
+
+#place-order:hover:not(:disabled) {
+  color: #160b2b;
+  background: #b7ff4a;
+  border-color: #ff4fd8;
+  box-shadow:
+    0 0 0 3px rgb(183 255 74 / 18%),
+    3px 3px 0 #ff4fd8,
+    0 0 24px rgb(183 255 74 / 30%);
+  transform: translate(2px, 2px);
+}
+
+#place-order:disabled {
+  color: #c3b3e3;
+  background: #38225d;
+  border-color: #76579d;
+  box-shadow: none;
+  opacity: 0.85;
 }
 
 .demo-disclaimer {
@@ -554,7 +595,17 @@ textarea:focus-visible {
   border-color: var(--color-line);
 }
 
+@media (width <= 1100px) {
+  .wordmark {
+    width: 270px;
+  }
+}
+
 @media (width <= 760px) {
+  .wordmark {
+    width: 220px;
+  }
+
   .product-information h1 {
     font-size: clamp(3rem, 12vw, 5.4rem);
   }
@@ -586,6 +637,10 @@ textarea:focus-visible {
 }
 
 @media (width <= 420px) {
+  .wordmark {
+    width: 190px;
+  }
+
   .product-information h1 {
     font-size: clamp(2.8rem, 13vw, 4rem);
   }
