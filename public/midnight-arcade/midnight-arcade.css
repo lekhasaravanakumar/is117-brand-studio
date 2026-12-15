@@ -608,3 +608,74 @@ textarea:focus-visible {
     transition: none !important;
   }
 }
+
+
+/* Midnight Arcade header and checkout emphasis */
+.site-header {
+  min-height: 142px;
+}
+
+.brand-link {
+  flex: 0 0 auto;
+}
+
+.wordmark {
+  display: block;
+  width: 390px;
+  max-width: 43vw;
+  height: auto;
+  filter: drop-shadow(0 0 15px rgb(255 79 216 / 58%));
+}
+
+#place-order.button-primary:not(:disabled) {
+  min-height: 4rem;
+  padding: 1.15rem 2rem;
+  color: #160b2b;
+  background: linear-gradient(110deg, #b7ff4a 0%, #d7ff83 48%, #ff4fd8 100%);
+  border: 2px solid #f7f0ff;
+  box-shadow: 0 0 0 3px rgb(255 79 216 / 25%), 0 0 26px rgb(255 79 216 / 48%), 7px 7px 0 #ff4fd8;
+  font-size: 0.72rem;
+  letter-spacing: 0.035em;
+  text-transform: uppercase;
+}
+
+#place-order.button-primary:not(:disabled):hover {
+  color: #160b2b;
+  filter: brightness(1.12);
+  transform: translate(2px, 2px);
+  box-shadow: 0 0 0 3px rgb(183 255 74 / 28%), 0 0 32px rgb(183 255 74 / 48%), 5px 5px 0 #ff4fd8;
+}
+
+@media (width <= 1100px) {
+  .site-header {
+    min-height: 128px;
+  }
+
+  .wordmark {
+    width: 330px;
+    max-width: 36vw;
+  }
+}
+
+@media (width <= 760px) {
+  .site-header {
+    min-height: 146px;
+  }
+
+  .wordmark {
+    width: 300px;
+    max-width: min(68vw, 300px);
+  }
+}
+
+@media (width <= 420px) {
+  .wordmark {
+    width: 250px;
+    max-width: 65vw;
+  }
+
+  #place-order.button-primary:not(:disabled) {
+    width: 100%;
+    font-size: 0.62rem;
+  }
+}
