@@ -144,11 +144,19 @@ h1 {
 
 .site-header {
   border-bottom: 1px solid var(--color-line);
+  align-items: center;
+}
+
+.brand-link {
+  display: block;
+  flex: 0 0 auto;
+  width: fit-content;
 }
 
 .wordmark {
-  width: 380px;
-  max-width: 100%;
+  display: block;
+  width: min(560px, 52vw);
+  max-width: none;
   height: auto;
   filter: drop-shadow(0 0 10px rgb(255 79 216 / 45%));
 }
@@ -597,13 +605,13 @@ textarea:focus-visible {
 
 @media (width <= 1100px) {
   .wordmark {
-    width: 330px;
+    width: min(460px, 48vw);
   }
 }
 
 @media (width <= 760px) {
   .wordmark {
-    width: 270px;
+    width: min(390px, 78vw);
   }
 
   .product-information h1 {
@@ -638,7 +646,7 @@ textarea:focus-visible {
 
 @media (width <= 420px) {
   .wordmark {
-    width: 230px;
+    width: 88vw;
   }
 
   .product-information h1 {
