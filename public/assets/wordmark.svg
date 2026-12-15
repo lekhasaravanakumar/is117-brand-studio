@@ -8,7 +8,7 @@
     <rect x="18" y="18" width="14" height="14" fill="#21143b"/>
     <rect x="22" y="22" width="6" height="6" fill="#ff9b50"/>
   </g>
-  <text x="58" y="28" fill="#d8c7ff" font-family="'Press Start 2P', monospace" font-size="17" letter-spacing="0.4">MIDNIGHT</text>
-  <text x="58" y="51" fill="#b7ff4a" font-family="'Press Start 2P', monospace" font-size="17" letter-spacing="0.4">ARCADE</text>
-  <text x="365" y="51" fill="#ff4fd8" font-family="'Space Grotesk', sans-serif" font-size="12" font-weight="700" letter-spacing="0.5">@TEE</text>
+  <text x="58" y="28" fill="#d8c7ff" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="900" letter-spacing="1.2">MIDNIGHT</text>
+  <text x="58" y="51" fill="#b7ff4a" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="900" letter-spacing="1.8">ARCADE</text>
+  <text x="365" y="51" fill="#ff4fd8" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="800" letter-spacing="0.8">@TEE</text>
 </svg>
