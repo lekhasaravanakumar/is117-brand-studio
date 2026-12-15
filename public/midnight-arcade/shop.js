@@ -118,7 +118,7 @@
       date: new Date().toISOString(),
     };
     const history = getHistory();
-    history.unshift(order);
+    history.push(order);
     try {
       localStorage.setItem("midnight-arcade-demo-orders", JSON.stringify(history));
     } catch {
