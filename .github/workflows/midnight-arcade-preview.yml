@@ -1,6 +1,8 @@
 name: Midnight Arcade preview
 
 on:
+  push:
+    branches: [feature/midnight-arcade-final]
   pull_request:
     branches: [feature/build-ab-tshirt]
   workflow_dispatch:
@@ -14,7 +16,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
         with:
-          ref: ${{ github.event.pull_request.head.sha || github.ref }}
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
       - uses: actions/setup-node@v7
         with:
           node-version: 22
@@ -29,7 +31,7 @@ jobs:
         run: npm run check
 
   preview:
-    if: github.event_name == 'pull_request' && github.event.pull_request.head.ref == 'feature/midnight-arcade-final'
+    if: (github.event_name == 'pull_request' && github.event.pull_request.head.ref == 'feature/midnight-arcade-final') || (github.event_name == 'push' && github.ref_name == 'feature/midnight-arcade-final')
     needs: check
     runs-on: ubuntu-latest
     permissions:
@@ -50,7 +52,7 @@ jobs:
       - name: Check out Midnight Arcade
         uses: actions/checkout@v7
         with:
-          ref: ${{ github.event.pull_request.head.ref }}
+          ref: ${{ github.event.pull_request.head.ref || github.ref_name }}
           path: preview-source
       - name: Add Midnight Arcade as a separate preview
         run: |
