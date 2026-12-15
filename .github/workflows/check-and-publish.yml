@@ -66,3 +66,39 @@ jobs:
       - name: Publish the checked website
         id: deployment
         uses: actions/deploy-pages@v5
+
+  preview-midnight-arcade:
+    if: github.event_name == 'pull_request' && github.event.pull_request.head.ref == 'feature/midnight-arcade'
+    needs: check
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}midnight-arcade/
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    steps:
+      - name: Check out the current published site
+        uses: actions/checkout@v7
+        with:
+          ref: main
+      - name: Check out Midnight Arcade
+        uses: actions/checkout@v7
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          path: preview-source
+      - name: Add the branch as a separate preview folder
+        run: |
+          mkdir -p public/midnight-arcade
+          cp -R preview-source/public/. public/midnight-arcade/
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: public
+      - name: Publish the site with the separate preview
+        id: deployment
+        uses: actions/deploy-pages@v5
