@@ -39,7 +39,7 @@
     historyEmpty.hidden = history.length > 0;
     history.forEach((order) => {
       const item = document.createElement("li");
-      item.textContent = `${order.reference} — ${order.quantity} shirt(s) — ${money(order.total)}`;
+      item.textContent = `${order.reference} - ${order.quantity} shirt(s) - ${money(order.total)}`;
       historyList.append(item);
     });
   };
