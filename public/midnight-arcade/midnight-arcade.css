@@ -10,7 +10,7 @@
   --color-danger: #f77;
   --color-neon: #b7ff4a;
   --font-body: "Space Grotesk", system-ui, sans-serif;
-  --font-display: "Space Grotesk", system-ui, sans-serif;
+  --font-display: "Bungee", "Arial Black", sans-serif;
   --font-mono: "Press Start 2P", ui-monospace, monospace;
 }
 
@@ -82,7 +82,7 @@ h4 {
   color: var(--color-ink);
   font-family: var(--font-display);
   font-weight: 800;
-  letter-spacing: -0.045em;
+  letter-spacing: -0.025em;
   text-wrap: balance;
 }
 
@@ -149,10 +149,10 @@ h1 {
 
 .wordmark {
   display: block;
-  width: 220px;
-  max-width: 26vw;
+  width: 230px;
+  max-width: 28vw;
   height: auto;
-  filter: drop-shadow(0 0 15px rgb(255 79 216 / 58%));
+  filter: drop-shadow(0 0 13px rgb(255 79 216 / 55%));
 }
 
 .main-nav {
