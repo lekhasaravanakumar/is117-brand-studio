@@ -25,7 +25,7 @@
   const getHistory = () => {
     try {
       const saved = JSON.parse(
-        localStorage.getItem("wildflower-demo-orders") || "[]",
+        localStorage.getItem("midnight-arcade-demo-orders") || "[]",
       );
       return Array.isArray(saved) ? saved : [];
     } catch {
@@ -109,7 +109,7 @@
     const quantity = bag.reduce((sum, item) => sum + item.quantity, 0);
     if (!quantity) return;
     const total = quantity * price;
-    const reference = `WF-${Date.now().toString(36).toUpperCase()}`;
+    const reference = `MA-${Date.now().toString(36).toUpperCase()}`;
     const order = {
       reference,
       quantity,
@@ -120,7 +120,7 @@
     const history = getHistory();
     history.unshift(order);
     try {
-      localStorage.setItem("wildflower-demo-orders", JSON.stringify(history));
+      localStorage.setItem("midnight-arcade-demo-orders", JSON.stringify(history));
     } catch {
       orderStatus.textContent = "This browser could not save the demo order.";
       return;
