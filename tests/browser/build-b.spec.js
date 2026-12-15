@@ -7,7 +7,7 @@ test("Build B validates the demo bag, totals orders, and restores order history"
 
   await expect(page).toHaveTitle("Build B — Midnight Arcade");
   await expect(page.getByRole("heading", { level: 1 })).toContainText(
-    "READY PLAYER ONE? THE GAME JUST GOT A DRESS CODE.",
+    /READY PLAYER ONE?\\s*THE GAME JUST GOT A DRESS CODE\./,
   );
   await expect(page.locator(".product-intro")).toContainText(
     "PRESS START. LET THE NOSTALGIA TAKE OVER.",
