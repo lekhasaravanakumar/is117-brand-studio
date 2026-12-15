@@ -22,10 +22,10 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npx playwright install --with-deps chromium
-      - name: Apply Prettier formatting
-        run: npx prettier --write public/ab.html public/build-b.html public/index.html public/midnight-arcade.css public/studio.html public/styleguide.html SPEC.md
       - name: Automatically fix CSS lint issues
         run: npx stylelint 'public/**/*.css' --fix
+      - name: Apply Prettier formatting after CSS fixes
+        run: npx prettier --write public/ab.html public/build-b.html public/index.html public/midnight-arcade.css public/studio.html public/styleguide.html SPEC.md
       - run: npm run check
 
   pages-status:
