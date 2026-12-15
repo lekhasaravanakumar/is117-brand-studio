@@ -733,18 +733,13 @@ body.editorial .order-history {
   align-items: start;
 }
 
-body.editorial .order-history > .eyebrow,
-body.editorial .order-history h2 {
+body.editorial .order-history-heading {
   grid-column: 1;
+  grid-row: 1;
   text-align: center;
 }
 
-body.editorial .order-history > .eyebrow {
-  grid-row: 1;
-}
-
-body.editorial .order-history h2 {
-  grid-row: 2;
+body.editorial .order-history-heading h2 {
   margin-top: 0.6rem;
 }
 
@@ -755,7 +750,7 @@ body.editorial #history-empty {
 }
 
 body.editorial #order-history-list {
-  grid-row: 1 / span 2;
+  grid-row: 1;
   justify-self: stretch;
 }
 
@@ -769,17 +764,11 @@ body.editorial #history-empty {
     gap: 1rem;
   }
 
-  body.editorial .order-history > .eyebrow,
-  body.editorial .order-history h2,
+  body.editorial .order-history-heading,
   body.editorial #order-history-list,
   body.editorial #history-empty {
     grid-column: 1;
     grid-row: auto;
-  }
-
-  body.editorial .order-history > .eyebrow,
-  body.editorial .order-history h2 {
-    text-align: center;
   }
 
   body.editorial #order-history-list,
