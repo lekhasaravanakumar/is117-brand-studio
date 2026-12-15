@@ -1,9 +1,9 @@
-# Review 1 — Research — Midnight Arcade T-shirt
+# Review 1 - Research - Midnight Arcade T-shirt
 
 **Research checked:** December 15, 2026  
 **Brand direction:** Retro gaming-inspired streetwear
 
-This research is about Midnight Arcade and is separate from the Wildflower Studio project. I looked at three websites connected to retro gaming, arcade culture, and streetwear to help decide how I want my own brand and shopping experience to feel.
+For this research, I looked at three websites that connect to gaming, retro style, and streetwear. I wanted to see what I liked about them and what ideas I could use for Midnight Arcade.
 
 ## 1. Clothing-site comparison
 
@@ -11,86 +11,86 @@ This research is about Midnight Arcade and is separate from the Wildflower Studi
 Original site: https://9bitshirts.com/  
 Date checked: December 15, 2026
 
-**What I noticed:** I like that 9bitshirts has a variety of collections to choose from, and the designs are interesting. The layout is simple and easy to navigate. It does not overwhelm visitors with too many sections or options, so it is easier to find things.
+**What I noticed:** I like that they have a lot of different collections to choose from, and the designs are actually really good. The website also has a simple layout, so it is easy to get around. There aren't too many sections everywhere, which makes it easier to find things.
 
 ### Space Ace
 Original site: https://spaceace.ink/shop/retro-gaming-shirts  
 Date checked: December 15, 2026
 
-**What I noticed:** Space Ace is my favorite of the three. The animations and GIFs make the website feel like a fun video game. It makes me want to explore more of the website, and it gives me a nostalgic feeling because of its retro style. I like that the experience feels entertaining instead of just showing products.
+**What I noticed:** Space Ace is my favorite out of the three. I like that everything is animated and there are GIFs. It makes the website feel like a fun game and makes me want to keep looking around. It also gives me that nostalgic, retro feeling that I want Midnight Arcade to have.
 
 ### Culture Kings
 Original site: https://www.culturekings.com/collections/gaming-merch  
 Date checked: December 15, 2026
 
-**What I noticed:** Culture Kings has a familiar shopping layout like popular clothing brands, so it is easy to understand. I also like its bold, edgy, and unique designs. I think it appeals to actual gamers as well as people who enjoy baggy streetwear and want their clothing to stand out.
+**What I noticed:** Culture Kings looks like an actual clothing brand website, so the layout feels familiar and easy to understand. I also like the designs because they are bold, edgy, and unique. I think it attracts gamers as well as people who like baggy streetwear and want to wear something different.
 
 ### What I learned from comparing the sites
 
-I learned that animations can make a website more engaging and encourage visitors to explore more. I also learned that simple navigation matters. Even if a website looks interesting, visitors should still be able to find what they want without getting confused.
+One thing I learned is that animations can make a website more interesting and make people want to explore it. At the same time, the layout still needs to be simple. I don't want people to get confused trying to find things.
 
 For Midnight Arcade, I want to combine the fun, game-like experience of Space Ace, the simple navigation of 9bitshirts, and the streetwear shopping feel of Culture Kings.
 
 ## 2. Positioning and possible shoppers
 
-I considered two ways to position the T-shirt:
+I thought about two directions for the T-shirt:
 
-1. **Gaming fan merchandise:** The shirt is mainly for people who play video games and want clothing connected to their gaming interests.
-2. **Retro gaming-inspired streetwear:** The shirt uses arcade culture as a fashion direction. People can like the style even if they are not serious gamers.
+1. **Gaming fan merchandise:** Gaming merchandise for people who play video games and want to wear something related to gaming.
+2. **Retro gaming-inspired streetwear:** Retro gaming-inspired streetwear that can appeal to gamers and people who just like the style.
 
-I chose **retro gaming-inspired streetwear** because I want Midnight Arcade to appeal to both gamers and people who enjoy unique, edgy clothing.
+I chose the second one because I want Midnight Arcade to be for both types of shoppers.
 
-### Possible shopper 1 — The gamer
+### Possible shopper 1 - The gamer
 
-This shopper enjoys video games and recognizes arcade references. They may connect with the nostalgia and gaming atmosphere behind the brand.
+People who enjoy video games and have an interest in old-school games, arcades, and gaming nostalgia.
 
-### Possible shopper 2 — The streetwear shopper
+### Possible shopper 2 - The streetwear shopper
 
-This shopper likes bold, unique, and edgy clothing, including baggy streetwear. They may be interested in Midnight Arcade because of its style, even if they are not an active gamer.
+People who like unique, edgy clothing and baggy streetwear. They might like the style even if they are not really into gaming.
 
 ### Chosen audience
 
-Midnight Arcade is for both groups: people who enjoy retro games and arcade nostalgia, and people who like unique streetwear. The brand should not make someone feel like they have to be a gamer to enjoy the clothing.
+I want both groups to feel like they can shop at Midnight Arcade. They don't have to be a gamer to like the brand.
 
 ## 3. Brand experience, design choices, and honest persuasion
 
-I want visitors to feel **excited, nostalgic, curious, and entertained** when they first open Midnight Arcade. I want the website to feel like stepping into an old-school arcade. The animations, colors, and retro gaming details should make people curious and encourage them to explore more of the store.
+When someone first opens the website, I want them to feel excited, nostalgic, curious, and entertained. I want it to feel like they have stepped into an old-school arcade. The animations, colors, and retro details should make people want to look around the website more.
 
-My main brand concept is that **shoppers are treated like players, not just customers**. In video games, players choose how their characters look and express themselves through different styles. Midnight Arcade brings that idea into the shopping experience through its arcade language and atmosphere. This is a brand concept, not a feature where shoppers currently build or customize a full avatar.
+My idea is that shoppers are treated like players, not just customers. In video games, players get to choose how their characters look and what they wear. I wanted to bring that feeling into Midnight Arcade through the way the website is designed and the language it uses. This is just the brand concept. The website does not currently have an avatar builder or outfit customization feature.
 
-The brand personality is **playful, bold, energetic, and nostalgic**. I want the website to be fun and game-like while keeping the layout functional and easy to navigate.
+I want the brand to feel playful, bold, energetic, and nostalgic. The website should be fun to use, but it also needs to work properly and be easy to navigate.
 
-The product itself is a **simple everyday plain white T-shirt** that fits the arcade-inspired lifestyle. The shirt does not need to have a gaming graphic for the brand experience to connect it to arcade culture.
+The product is a plain white T-shirt that people can wear as an everyday shirt. I want it to fit the arcade-inspired style of the brand, even though it does not have a gaming graphic on it.
 
-I want people to be interested in the shirt because of the fun experience and identity behind Midnight Arcade. The website introduces shoppers to a nostalgic gaming atmosphere, while the plain white T-shirt gives them a simple everyday piece they can style in their own way. I should be clear about what the product actually is and avoid making unsupported claims about its material, fit, or other features.
+I want people to be interested in the shirt because of the Midnight Arcade experience and the brand behind it. The website gives the product a connection to gaming nostalgia, while the plain white shirt can be styled in different ways. I don't want to make claims about the shirt's fit or material that I can't prove.
 
 ## 4. What is known, what is assumed, and what still needs testing
 
 ### What I learned from the research
 
-- A variety of collections and a simple layout can make it easier for shoppers to browse, as I observed on 9bitshirts.
-- Animations and GIFs can make a shopping website feel more entertaining and memorable, as I experienced on Space Ace.
-- A familiar shopping layout and bold streetwear designs can help gaming merchandise appeal to people interested in fashion, as I observed on Culture Kings.
-- Midnight Arcade should balance an entertaining arcade atmosphere with clear, easy navigation.
+- I like that 9bitshirts has different collections but still keeps the layout simple.
+- I like how the animations and GIFs on Space Ace make the website feel more like a game.
+- Culture Kings showed me that gaming designs can also fit into a regular streetwear store.
+- I want Midnight Arcade to be fun to explore but still easy to use.
 
 ### Assumptions to test
 
-- Visitors will enjoy the game-like atmosphere and want to explore the website.
-- The website will be easy to navigate even with animations and arcade-inspired details.
-- Both gamers and people who enjoy unique streetwear will understand the brand.
-- The product presentation will make visitors interested in the plain white T-shirt.
+- People will enjoy the game-like website and want to look around.
+- People will still be able to find things easily even with the animations and arcade details.
+- Both gamers and streetwear shoppers will connect with the brand.
+- The way I show the plain white T-shirt will make people interested in it.
 
 ### What still needs testing
 
-I still need to find out whether the way I present the plain white T-shirt makes visitors interested in buying it. Since the shirt itself is simple, I want to see whether the arcade-inspired branding, product presentation, and overall shopping experience make people interested in it.
+The main thing I still want to test is whether the way I present the plain white T-shirt makes people interested in buying it. Since the shirt itself is simple, I want to see if the website, branding, and product presentation are enough to make visitors interested.
 
-### Classmate check — pending
+### Classmate check - pending
 
-A classmate still needs to open one of the original clothing sites and explain who they think that brand is trying to reach. I also need to ask whether the Midnight Arcade audience and the connection between the research and my design choices make sense.
+Ask a classmate to look at one of the websites and explain who they think it is made for. I also need to get their opinion on whether my audience and design choices make sense.
 
-### Peer review — pending
+### Peer review - pending
 
-GitHub issues for peer feedback still need to be opened. No peer feedback is being claimed in this research yet.
+Open the peer feedback issues. I have not received peer feedback yet.
 
 ## Sources
 
