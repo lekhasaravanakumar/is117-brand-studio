@@ -304,7 +304,6 @@ My current design preference is Build A. I prefer the “Bloom in your own way.�
 
 Classmate testing and feedback are still pending. Automated tests do not replace feedback from an actual shopper.
 
-
 ## Midnight Arcade rebrand — December 15, 2026
 
 The current storefront direction is **Midnight Arcade / @TEE**. This is a new visual direction applied to the existing Build A/B classroom storefront; the earlier Wildflower Studio research and decisions above remain a record of the previous version.
