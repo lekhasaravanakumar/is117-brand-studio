@@ -677,7 +677,7 @@ textarea:focus-visible {
 /* Build B keeps its editorial, text-first composition. */
 body.editorial .product-section {
   grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
-  gap: clamp(3rem, 7vw, 8rem);
+  gap: clamp(4rem, 8vw, 9rem);
   align-items: center;
 }
 
