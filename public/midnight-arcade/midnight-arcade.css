@@ -691,7 +691,7 @@ body.editorial .product-information {
 body.editorial .product-visual {
   grid-column: 2;
   grid-row: 1;
-  transform: translateY(-4rem) rotate(1deg);
+  transform: translateY(-5rem) rotate(1deg);
 }
 
 body.editorial .editorial-kicker {
