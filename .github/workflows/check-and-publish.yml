@@ -23,7 +23,7 @@ jobs:
       - name: Fix CSS lint formatting
         run: npx stylelint 'public/**/*.css' --fix
       - name: Format the separate Midnight Arcade preview
-        run: npx prettier --write "public/midnight-arcade/**/*"
+        run: npx prettier --write "public/midnight-arcade/**/*.{html,css,js}"
       - run: npm run check
 
   pages-status:
