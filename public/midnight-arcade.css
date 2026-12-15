@@ -1,7 +1,7 @@
 :root {
   --color-paper: #100923; --color-ink: #f7f0ff; --color-muted: #c3b3e3;
   --color-line: #4b356f; --color-accent: #ff4fd8; --color-tangerine: #ff9b50;
-  --color-soft: #d8c7ff; --color-white: #21143b; --color-danger: #ff7777;
+  --color-soft: #d8c7ff; --color-white: #21143b; --color-danger: #ff7777; --color-neon: #b7ff4a;
   --font-body: "Space Grotesk", system-ui, sans-serif;
   --font-display: "Space Grotesk", system-ui, sans-serif;
   --font-mono: "Press Start 2P", ui-monospace, monospace;
@@ -13,7 +13,7 @@ body {
   background-image: linear-gradient(rgba(185,145,255,.075) 1px,transparent 1px),linear-gradient(90deg,rgba(185,145,255,.075) 1px,transparent 1px),radial-gradient(ellipse at 50% 0%,rgba(111,55,173,.32),transparent 55%);
   background-size: 32px 32px,32px 32px,auto; font-family: var(--font-body);
 }
-body::before { position:fixed; z-index:-1; pointer-events:none; content:""; inset:0; opacity:.16; background:repeating-linear-gradient(to bottom,transparent 0,transparent 3px,rgba(255,255,255,.12) 4px); }
+body::before { position:fixed; z-index:10; pointer-events:none; content:""; inset:0; opacity:.10; mix-blend-mode:soft-light; background:repeating-linear-gradient(to bottom,transparent 0,transparent 3px,rgba(255,255,255,.12) 4px); }
 ::selection { color:#160b2b; background:#b7ff4a; }
 a { color:#ff8be6; text-decoration-color:rgba(255,139,230,.55); text-underline-offset:.2em; }
 a:hover { color:#ffc0f1; }
