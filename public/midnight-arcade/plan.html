@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Midnight Arcade Review 2 plan for the retro gaming-inspired T-shirt store." />
+    <title>Plan - Midnight Arcade</title>
+    <link rel="icon" href="data:," />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Space+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="midnight-arcade.css" />
+    <style>
+      .plan-main { padding-bottom: 5rem; }
+      .plan-intro { max-width: 760px; }
+      .plan-panel { border: 1px solid var(--color-muted); border-radius: 1rem; padding: 1.4rem; background: rgba(255,255,255,.035); margin: 1.25rem auto; max-width: 960px; }
+      .plan-panel h2 { font-size: clamp(1.4rem, 3vw, 2.2rem); margin-top: .5rem; }
+      .plan-panel p, .plan-panel li { line-height: 1.65; }
+      .plan-columns { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+      .plan-story { border-top: 1px solid var(--color-muted); padding-top: .7rem; margin-top: 1rem; }
+      .plan-tag { font-family: "Press Start 2P", monospace; font-size: .58rem; color: var(--color-neon); }
+      .pending { color: var(--color-neon); font-weight: 700; }
+      .plan-panel a { color: var(--color-accent); }
+      @media (max-width: 760px) { .plan-columns { grid-template-columns: 1fr; } }
+    </style>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header wrap">
+      <a class="brand-link" href="index.html" aria-label="Midnight Arcade home">
+        <img class="wordmark" src="assets/wordmark.svg" alt="Midnight Arcade" width="175" height="26" />
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a class="nav-link" href="index.html">Shop</a>
+        <a class="nav-link" href="styleguide.html">Style guide</a>
+        <a class="nav-link" href="studio.html">Studio</a>
+        <a class="nav-link" href="research.html">Research</a>
+        <a class="nav-link" href="plan.html" aria-current="page">Plan</a>
+      </nav>
+      <span class="micro-label">Review 2 / Plan</span>
+    </header>
+
+    <main id="main" class="plan-main">
+      <section class="page-hero wrap" aria-labelledby="plan-title">
+        <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> PLAYER INTEL / REVIEW 02 / DECEMBER 15, 2026</p>
+        <h1 id="plan-title">PICK THE PLAN.<br />PRESS START.</h1>
+        <div class="plan-intro">
+          <p class="hero-summary">This is my plan for the Midnight Arcade T-shirt store. I chose the design, thought about who would shop here, and planned how I will test the shopping experience.</p>
+        </div>
+      </section>
+
+      <section class="plan-panel" aria-labelledby="direction-title">
+        <span class="plan-tag">01 / THE STORE DIRECTION</span>
+        <h2 id="direction-title">FULL ARCADE EXPERIENCE.</h2>
+        <div class="plan-columns">
+          <div>
+            <h3>Option A / Simple clothing store</h3>
+            <p>A cleaner, product-focused layout where the shirt, size, price, and bag are the main focus. It would be easy to shop, but would show less of the arcade personality.</p>
+          </div>
+          <div>
+            <h3>Option B / Chosen design</h3>
+            <p>Bold retro visuals, glowing colors, animations, and arcade-inspired wording. I chose this because it fits the playful, bold, energetic, and nostalgic brand. Navigation and shopping details will still stay simple.</p>
+          </div>
+        </div>
+        <p><strong>Main shopper:</strong> People who enjoy retro gaming, old-school arcades, and gaming nostalgia. A second audience is people who like retro-inspired streetwear.</p>
+        <p><strong>Brand promise:</strong> Bring old-school arcade style into everyday streetwear.</p>
+        <h3>Two honest ways to persuade</h3>
+        <ul>
+          <li><strong>Liking:</strong> The fun, nostalgic arcade design can help shoppers connect with the brand and enjoy browsing.</li>
+          <li><strong>Consistency:</strong> A clear shopping process makes it easy to go from choosing a size to adding the shirt to the bag.</li>
+        </ul>
+      </section>
+
+      <section class="plan-panel" aria-labelledby="tools-title">
+        <span class="plan-tag">02 / THE TOOLS</span>
+        <h2 id="tools-title">WHAT BUILDS THE STORE.</h2>
+        <p>I am using HTML for the page structure, CSS for the arcade look and responsive layout, and JavaScript for the size selection, demo bag, and demo order. GitHub Pages hosts the website. These tools are enough for this project, so I do not need to rebuild it with React.</p>
+      </section>
+
+      <section class="plan-panel" aria-labelledby="stories-title">
+        <span class="plan-tag">03 / SHOPPER STORIES</span>
+        <h2 id="stories-title">FIVE THINGS SHOPPERS NEED.</h2>
+        <article class="plan-story">
+          <h3>1. Choose a size</h3>
+          <p>As a shopper, I want to select my T-shirt size so I can choose the one I want before adding it to my bag.</p>
+          <p><strong>Test:</strong> Select S, M, L, and XL and check that the correct size appears in the bag.</p>
+        </article>
+        <article class="plan-story">
+          <h3>2. Add the shirt to the bag</h3>
+          <p>As a shopper, I want to add the T-shirt to my bag so I can review my selection before confirming a demo order.</p>
+          <p><strong>Test:</strong> Add a shirt and check that the correct size and quantity appear in the bag.</p>
+        </article>
+        <article class="plan-story">
+          <h3>3. Confirm a demo order</h3>
+          <p>As a shopper, I want to confirm my demo order so I can see a confirmation with an order reference and total.</p>
+          <p><strong>Test:</strong> Confirm a demo order and check that the confirmation displays an order reference and the correct total.</p>
+        </article>
+        <article class="plan-story">
+          <h3>4. View past demo orders</h3>
+          <p>As a shopper, I want to view previous demo orders so I can find their references and totals even after refreshing the page.</p>
+          <p><strong>Test:</strong> Confirm a demo order, refresh the page, and check that the same reference and total still appear in the order history.</p>
+        </article>
+        <article class="plan-story">
+          <h3>5. Use the store on a phone</h3>
+          <p>As a shopper, I want the store to work properly on my phone so I can browse and shop without struggling with the layout.</p>
+          <p><strong>Test:</strong> Open the store at a narrow screen size and check that text, buttons, product details, and navigation are usable and do not overlap or get cut off.</p>
+        </article>
+      </section>
+
+      <section class="plan-panel" aria-labelledby="checkout-title">
+        <span class="plan-tag">04 / DEMO CHECKOUT</span>
+        <h2 id="checkout-title">A DEMO ORDER THAT STAYS.</h2>
+        <p>The checkout is only a classroom demo. It does not take payment or collect personal information.</p>
+        <p>JavaScript keeps the current bag in memory while the page is open. When the shopper confirms the demo order, the script creates a reference that starts with <code>MA-</code>, calculates the total, and saves the order in the browser's <code>localStorage</code> under <code>midnight-arcade-demo-orders</code>. The saved order includes its reference, quantity, total, items, and date.</p>
+        <p>When the page is opened or refreshed, JavaScript reads the saved order history and displays the references and totals again. The current bag itself does not stay after a refresh. This is browser storage for a demo, not a real order database.</p>
+      </section>
+
+      <section class="plan-panel" aria-labelledby="react-title">
+        <span class="plan-tag">05 / REACT DOCUMENTARY</span>
+        <h2 id="react-title">BREAK IT INTO PIECES.</h2>
+        <p>The React documentary explained why reusable components and state are useful when building interactive websites. Components are smaller pieces of a page that can be reused. State is information that can change when someone interacts with the page.</p>
+        <p>I can connect these ideas to Midnight Arcade even though my current site uses HTML, CSS, and JavaScript instead of React. The product section, size selector, player inventory, and order history are separate parts of the experience. The selected size and the contents of the demo bag are examples of information that changes as a shopper uses the site. Thinking about the page in separate parts makes it easier to organize and test.</p>
+      </section>
+
+      <section class="plan-panel" aria-labelledby="checks-title">
+        <span class="plan-tag">06 / TESTING AND PRIVACY</span>
+        <h2 id="checks-title">MAKE SURE IT WORKS.</h2>
+        <h3>Keyboard check</h3>
+        <p>I will use Tab and Shift + Tab to move through the store, and Enter or Space to activate controls. I will check that every link and button can be reached, the size can be selected with the keyboard, the focus is visible, and the demo checkout can be completed without a mouse.</p>
+        <h3>Phone check</h3>
+        <p>I will test the store at a narrow screen size. The navigation, product details, size choices, quantity field, and buttons should remain easy to read and use without overlapping or being cut off.</p>
+        <h3>Privacy</h3>
+        <p>The store is a demo only. It will not collect payment details, account information, or personal information. The browser only saves demo order information such as the reference, quantity, total, items, and date so the order history can still be shown after a refresh.</p>
+      </section>
+
+      <section class="plan-panel" aria-labelledby="measure-title">
+        <span class="plan-tag">07 / WHAT TO MEASURE</span>
+        <h2 id="measure-title">DO VISITORS ADD THE TEE?</h2>
+        <p>I want to measure how many visitors add the T-shirt to their bag. This can help me understand whether the product page makes visitors interested enough to interact with the shirt. Google Analytics could measure page visits and add-to-bag clicks. This is only a measurement plan. I am not adding analytics tracking right now.</p>
+      </section>
+
+      <section class="plan-panel" aria-labelledby="feedback-title">
+        <span class="plan-tag">08 / FEEDBACK</span>
+        <h2 id="feedback-title">NEXT PLAYER CHECK.</h2>
+        <h3>Classmate check</h3>
+        <p class="pending">Pending. I will ask a classmate to explain one of the user stories and try the related part of the website. I will use their feedback to see whether the goal and test make sense, and revise the plan if needed.</p>
+        <h3>GitHub peer feedback</h3>
+        <p class="pending">Pending. I will review any feedback issues when they are available and decide whether to fix, investigate, save for later, or decline each suggestion. I will explain my decision and ask the reviewer to try again if I make a change.</p>
+      </section>
+
+      <section class="plan-panel" aria-labelledby="links-title">
+        <span class="plan-tag">PROJECT LINKS</span>
+        <h2 id="links-title">KEEP EXPLORING.</h2>
+        <ul>
+          <li><a href="index.html">Midnight Arcade store</a></li>
+          <li><a href="research.html">Review 1 / Research</a></li>
+          <li><a href="https://github.com/lekhasaravanakumar/is117-brand-studio">GitHub repository</a></li>
+        </ul>
+      </section>
+    </main>
+    <footer class="wrap">
+      <p><strong>MIDNIGHT ARCADE.</strong> Press start. Stay a while.</p>
+      <a href="index.html">Back to the store ↗</a>
+    </footer>
+  </body>
+</html>
