@@ -7,7 +7,13 @@ test("Build B validates the demo bag, totals orders, and restores order history"
 
   await expect(page).toHaveTitle("Build B — Midnight Arcade");
   await expect(page.getByRole("heading", { level: 1 })).toContainText(
-    "A plain tee. A very loud entrance.",
+    "NOT EVERY CLASSIC NEEDS A REBOOT.",
+  );
+  await expect(page.locator(".product-intro")).toContainText(
+    "PRESS START. LET THE NOSTALGIA TAKE OVER.",
+  );
+  await expect(page.locator(".product-description")).toContainText(
+    "Some things never go out of style.",
   );
   await expect(page.locator(".price")).toContainText("$28");
   await expect(page.locator('input[name="size"]')).toHaveCount(4);
