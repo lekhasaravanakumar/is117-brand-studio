@@ -149,8 +149,8 @@ h1 {
 
 .wordmark {
   display: block;
-  width: 340px;
-  max-width: 40vw;
+  width: 220px;
+  max-width: 26vw;
   height: auto;
   filter: drop-shadow(0 0 15px rgb(255 79 216 / 58%));
 }
@@ -645,8 +645,8 @@ textarea:focus-visible {
   }
 
   .wordmark {
-    width: 300px;
-    max-width: 34vw;
+    width: 195px;
+    max-width: 24vw;
   }
 }
 
@@ -656,15 +656,15 @@ textarea:focus-visible {
   }
 
   .wordmark {
-    width: 270px;
-    max-width: min(64vw, 270px);
+    width: 175px;
+    max-width: min(42vw, 175px);
   }
 }
 
 @media (width <= 420px) {
   .wordmark {
-    width: 230px;
-    max-width: 62vw;
+    width: 155px;
+    max-width: 40vw;
   }
 
   #place-order.button-primary:not(:disabled) {
