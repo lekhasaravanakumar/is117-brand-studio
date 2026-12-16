@@ -861,3 +861,33 @@ body:not(.editorial) #history-empty {
     max-width: 28vw;
   }
 }
+
+
+/* Standalone power-up symbol: no initials or full-name lettering */
+.wordmark {
+  width: 66px;
+  max-width: 16vw;
+  height: auto;
+  filter: drop-shadow(0 0 9px rgb(255 79 216 / 45%));
+}
+
+@media (width <= 1100px) {
+  .wordmark {
+    width: 62px;
+    max-width: 14vw;
+  }
+}
+
+@media (width <= 760px) {
+  .wordmark {
+    width: 58px;
+    max-width: min(20vw, 58px);
+  }
+}
+
+@media (width <= 420px) {
+  .wordmark {
+    width: 54px;
+    max-width: 18vw;
+  }
+}
