@@ -831,3 +831,33 @@ body:not(.editorial) #history-empty {
     text-align: left;
   }
 }
+
+
+/* Compact MA header mark */
+.wordmark {
+  width: 118px;
+  max-width: 20vw;
+  height: auto;
+  filter: drop-shadow(0 0 8px rgb(255 79 216 / 42%));
+}
+
+@media (width <= 1100px) {
+  .wordmark {
+    width: 108px;
+    max-width: 18vw;
+  }
+}
+
+@media (width <= 760px) {
+  .wordmark {
+    width: 102px;
+    max-width: min(30vw, 102px);
+  }
+}
+
+@media (width <= 420px) {
+  .wordmark {
+    width: 94px;
+    max-width: 28vw;
+  }
+}
