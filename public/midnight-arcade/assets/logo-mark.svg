@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 84 84" role="img" aria-labelledby="title">
+  <title id="title">Midnight Arcade pixel power-up mark</title>
+  <defs>
+    <linearGradient id="tile" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#392064"/>
+      <stop offset="1" stop-color="#140a29"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2.4" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect x="3" y="3" width="78" height="78" rx="18" fill="url(#tile)" stroke="#ff4fd8" stroke-width="3"/>
+  <path d="M34 12h12v10h10v12h10v12H56v10H44v10H34V56H22V44H12V34h10V22h12z" fill="#b7ff4a" filter="url(#glow)"/>
+  <path d="M34 22h12v12h12v12H46v12H34V46H22V34h12z" fill="#ff4fd8"/>
+  <rect x="36" y="31" width="8" height="18" fill="#fff0b8"/>
+  <rect x="31" y="36" width="18" height="8" fill="#fff0b8"/>
+  <rect x="60" y="13" width="5" height="5" fill="#b7ff4a"/>
+  <rect x="14" y="59" width="5" height="5" fill="#ff4fd8"/>
+</svg>
