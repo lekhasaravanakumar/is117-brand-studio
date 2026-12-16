@@ -149,10 +149,10 @@ h1 {
 
 .wordmark {
   display: block;
-  width: 230px;
-  max-width: 28vw;
+  width: 66px;
+  max-width: 16vw;
   height: auto;
-  filter: drop-shadow(0 0 13px rgb(255 79 216 / 55%));
+  filter: drop-shadow(0 0 9px rgb(255 79 216 / 45%));
 }
 
 .main-nav {
@@ -649,8 +649,8 @@ textarea:focus-visible {
   }
 
   .wordmark {
-    width: 195px;
-    max-width: 24vw;
+    width: 62px;
+    max-width: 14vw;
   }
 }
 
@@ -660,15 +660,15 @@ textarea:focus-visible {
   }
 
   .wordmark {
-    width: 175px;
-    max-width: min(42vw, 175px);
+    width: 58px;
+    max-width: min(20vw, 58px);
   }
 }
 
 @media (width <= 420px) {
   .wordmark {
-    width: 155px;
-    max-width: 40vw;
+    width: 54px;
+    max-width: 18vw;
   }
 
   #place-order.button-primary:not(:disabled) {
@@ -832,62 +832,3 @@ body:not(.editorial) #history-empty {
   }
 }
 
-
-/* Compact MA header mark */
-.wordmark {
-  width: 118px;
-  max-width: 20vw;
-  height: auto;
-  filter: drop-shadow(0 0 8px rgb(255 79 216 / 42%));
-}
-
-@media (width <= 1100px) {
-  .wordmark {
-    width: 108px;
-    max-width: 18vw;
-  }
-}
-
-@media (width <= 760px) {
-  .wordmark {
-    width: 102px;
-    max-width: min(30vw, 102px);
-  }
-}
-
-@media (width <= 420px) {
-  .wordmark {
-    width: 94px;
-    max-width: 28vw;
-  }
-}
-
-
-/* Standalone power-up symbol: no initials or full-name lettering */
-.wordmark {
-  width: 66px;
-  max-width: 16vw;
-  height: auto;
-  filter: drop-shadow(0 0 9px rgb(255 79 216 / 45%));
-}
-
-@media (width <= 1100px) {
-  .wordmark {
-    width: 62px;
-    max-width: 14vw;
-  }
-}
-
-@media (width <= 760px) {
-  .wordmark {
-    width: 58px;
-    max-width: min(20vw, 58px);
-  }
-}
-
-@media (width <= 420px) {
-  .wordmark {
-    width: 54px;
-    max-width: 18vw;
-  }
-}
