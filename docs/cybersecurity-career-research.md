@@ -1,4 +1,4 @@
-# Career Research , Cybersecurity Analyst
+# Career Research - Cybersecurity Analyst
 
 **Date checked:** December 15, 2026
 
@@ -8,7 +8,7 @@ What skills do employers look for in cybersecurity interns, and what kind of pro
 
 ## Employer sources
 
-### Jack Henry , Cybersecurity Analyst Intern, Summer 2027
+### Jack Henry - Cybersecurity Analyst Intern, Summer 2027
 
 [Official Jack Henry job posting](https://careers.jackhenry.com/job/united-states/cybersecurity-analyst-intern-summer-2027/42859/104649114944)
 
@@ -16,7 +16,7 @@ The internship involves reviewing security logs and alerts, investigating suspic
 
 The program is remote and full-time, running June 7 through August 13, 2027. The posting lists 40 hours per week and $25 per hour. An application deadline is not stated.
 
-### Daiichi Sankyo , IT Risk & Security Governance Intern
+### Daiichi Sankyo - IT Risk & Security Governance Intern
 
 [Official Daiichi Sankyo job posting](https://careers.daiichisankyo.com/job/IT-Risk-%26amp%3B-Security-Governance-Intern/2525-en_US)
 
@@ -38,6 +38,6 @@ I will clearly identify it as a guided practice lab, not professional experience
 
 ## Sources
 
-- [Jack Henry , Cybersecurity Analyst Intern, Summer 2027](https://careers.jackhenry.com/job/united-states/cybersecurity-analyst-intern-summer-2027/42859/104649114944)
-- [Daiichi Sankyo , IT Risk & Security Governance Intern](https://careers.daiichisankyo.com/job/IT-Risk-%26amp%3B-Security-Governance-Intern/2525-en_US)
-- [TryHackMe , Beginner Path](https://tryhackme.com/beginner-path)
+- [Jack Henry - Cybersecurity Analyst Intern, Summer 2027](https://careers.jackhenry.com/job/united-states/cybersecurity-analyst-intern-summer-2027/42859/104649114944)
+- [Daiichi Sankyo - IT Risk & Security Governance Intern](https://careers.daiichisankyo.com/job/IT-Risk-%26amp%3B-Security-Governance-Intern/2525-en_US)
+- [TryHackMe - Beginner Path](https://tryhackme.com/beginner-path)
