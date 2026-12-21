@@ -92,9 +92,15 @@ The main thing I still want to test is whether the way I present the plain white
 
 Ask a classmate to look at one of the websites and explain who they think it is made for. I also need to get their opinion on whether my audience and design choices make sense.
 
-### Peer review - pending
+### Peer review - initial feedback received
 
-Open the peer feedback issues. I have not received peer feedback yet.
+Victoria (@victoriap537) reviewed the Midnight Arcade storefront and opened [Issue #7: Peer Review: Midnight Arcade (build-b.html) - Add max quantity limit](https://github.com/lekhasaravanakumar/is117-brand-studio/issues/7).
+
+She liked the game-inspired design on both layouts and preferred Build A. She said both layouts were engaging and easy to follow, and that the controls worked smoothly. In the GitHub issue, she also documented that size selection, quantity changes, cart totals, invalid quantity handling, demo checkout, and order persistence after reloading worked during her test.
+
+**Suggested improvement:** She found that the cart allowed more than 5,000 shirts and recommended adding a reasonable maximum quantity per item or cart (for example, 10 or 20) with matching validation. This is recorded in Issue #7.
+
+**Still open:** Review and decide how to address the quantity-limit suggestion, make the change if appropriate, and ask Victoria to retry the updated store. Her feedback on the Research Project is still in progress. The separate classmate source/audience check above is also still pending.
 
 ## Sources
 
