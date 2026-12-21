@@ -74,8 +74,14 @@
       form.querySelector('input[name="size"]').focus();
       return;
     }
-    if (!Number.isInteger(quantity) || quantity < 1 || quantity > 10) {
-      quantityInput.setCustomValidity("Choose a quantity from 1 to 10.");
+    const currentBagQuantity = bag.reduce((sum, item) => sum + item.quantity, 0);
+    const remainingCapacity = 10 - currentBagQuantity;
+    if (!Number.isInteger(quantity) || quantity < 1 || quantity > remainingCapacity) {
+      quantityInput.setCustomValidity(
+        remainingCapacity > 0
+          ? `You can add up to ${remainingCapacity} more shirt(s). The demo bag limit is 10.`
+          : "Your demo bag has reached the 10-shirt limit. Clear the bag to start again.",
+      );
       quantityInput.reportValidity();
       return;
     }
