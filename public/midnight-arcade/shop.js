@@ -75,12 +75,12 @@
       return;
     }
     const currentBagQuantity = bag.reduce((sum, item) => sum + item.quantity, 0);
-    const remainingCapacity = 10 - currentBagQuantity;
+    const remainingCapacity = 20 - currentBagQuantity;
     if (!Number.isInteger(quantity) || quantity < 1 || quantity > remainingCapacity) {
       quantityInput.setCustomValidity(
         remainingCapacity > 0
-          ? `You can add up to ${remainingCapacity} more shirt(s). The demo bag limit is 10.`
-          : "Your demo bag has reached the 10-shirt limit. Clear the bag to start again.",
+          ? `You can add up to ${remainingCapacity} more shirt(s). The demo bag limit is 20.`
+          : "Your demo bag has reached the 20-shirt limit. Clear the bag to start again.",
       );
       quantityInput.reportValidity();
       return;
