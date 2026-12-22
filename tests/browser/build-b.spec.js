@@ -54,25 +54,27 @@ test("Build B validates the demo bag, totals orders, and restores order history"
   await expect(page.locator("#order-history-list")).toContainText("$56.00");
 });
 
+test(
+  "Build B limits the entire demo bag to 20 shirts across sizes",
+  async ({ page }) => {
+    await page.goto("/midnight-arcade/build-b.html");
 
-test("Build B limits the entire demo bag to 20 shirts across sizes", async ({ page }) => {
-  await page.goto("/midnight-arcade/build-b.html");
+    await page.locator('input[name="size"][value="S"]').check();
+    await page.locator("#quantity").fill("10");
+    await page.getByRole("button", { name: /add to player bag/i }).click();
+    await expect(page.locator("#bag-count")).toHaveText("10");
 
-  await page.locator('input[name="size"][value="S"]').check();
-  await page.locator("#quantity").fill("10");
-  await page.getByRole("button", { name: /add to player bag/i }).click();
-  await expect(page.locator("#bag-count")).toHaveText("10");
+    await page.locator('input[name="size"][value="M"]').check();
+    await page.locator("#quantity").fill("10");
+    await page.getByRole("button", { name: /add to player bag/i }).click();
+    await expect(page.locator("#bag-count")).toHaveText("20");
 
-  await page.locator('input[name="size"][value="M"]').check();
-  await page.locator("#quantity").fill("10");
-  await page.getByRole("button", { name: /add to player bag/i }).click();
-  await expect(page.locator("#bag-count")).toHaveText("20");
-
-  await page.locator('input[name="size"][value="L"]').check();
-  await page.locator("#quantity").fill("1");
-  await page.getByRole("button", { name: /add to player bag/i }).click();
-  await expect(page.locator("#bag-count")).toHaveText("20");
-  expect(
-    await page.locator("#quantity").evaluate((input) => input.validity.valid),
-  ).toBe(false);
-});
+    await page.locator('input[name="size"][value="L"]').check();
+    await page.locator("#quantity").fill("1");
+    await page.getByRole("button", { name: /add to player bag/i }).click();
+    await expect(page.locator("#bag-count")).toHaveText("20");
+    expect(
+      await page.locator("#quantity").evaluate((input) => input.validity.valid),
+    ).toBe(false);
+  },
+);
