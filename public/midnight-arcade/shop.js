@@ -33,13 +33,83 @@
     }
   };
 
+  const historySummary = document.querySelector("#history-summary");
+
   const renderHistory = () => {
     const history = getHistory();
+    const newestFirst = history
+      .map((order, index) => ({ ...order, originalIndex: index }))
+      .sort((a, b) => {
+        const dateA = Date.parse(a.date || "") || 0;
+        const dateB = Date.parse(b.date || "") || 0;
+        return dateB - dateA || b.originalIndex - a.originalIndex;
+      });
+
     historyList.replaceChildren();
     historyEmpty.hidden = history.length > 0;
-    history.forEach((order) => {
+
+    const totalShirts = history.reduce(
+      (sum, order) => sum + (Number(order.quantity) || 0),
+      0,
+    );
+    const totalSpent = history.reduce(
+      (sum, order) => sum + (Number(order.total) || 0),
+      0,
+    );
+    historySummary.textContent = history.length
+      ? `${history.length} demo order${history.length === 1 ? "" : "s"} · ${totalShirts} shirt${totalShirts === 1 ? "" : "s"} · ${money(totalSpent)} total`
+      : "";
+
+    newestFirst.forEach((order) => {
       const item = document.createElement("li");
-      item.textContent = `${order.reference} - ${order.quantity} shirt(s) - ${money(order.total)}`;
+      item.className = "order-history-item";
+
+      const details = document.createElement("details");
+      details.className = "order-entry";
+
+      const summary = document.createElement("summary");
+      summary.className = "order-entry-summary";
+
+      const reference = document.createElement("span");
+      reference.className = "order-reference";
+      reference.textContent = order.reference || "Demo order";
+
+      const date = document.createElement("span");
+      date.className = "order-date";
+      const parsedDate = order.date ? new Date(order.date) : null;
+      date.textContent =
+        parsedDate && !Number.isNaN(parsedDate.getTime())
+          ? parsedDate.toLocaleDateString("en-US", {
+              month: "short",
+              day: "numeric",
+              year: "numeric",
+            })
+          : "Date unavailable";
+
+      const total = document.createElement("strong");
+      total.className = "order-total";
+      total.textContent = money(Number(order.total) || 0);
+
+      summary.append(reference, date, total);
+
+      const orderDetails = document.createElement("div");
+      orderDetails.className = "order-entry-details";
+
+      const status = document.createElement("span");
+      status.className = "demo-order-status";
+      status.textContent = "DEMO ORDER";
+
+      const items = document.createElement("p");
+      items.textContent =
+        Array.isArray(order.items) && order.items.length
+          ? order.items
+              .map((entry) => `White T-shirt · Size ${entry.size} · Qty ${entry.quantity}`)
+              .join(" | ")
+          : `${Number(order.quantity) || 0} white T-shirt(s)`;
+
+      orderDetails.append(status, items);
+      details.append(summary, orderDetails);
+      item.append(details);
       historyList.append(item);
     });
   };
